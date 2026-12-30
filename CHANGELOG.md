@@ -4,7 +4,9 @@ Notable changes to Document Workspace UI (formerly Bootwitch Interface) are reco
 
 ## Unreleased
 
-Nothing yet.
+### Added
+
+- `.nvmrc`, which records that local development uses Node 24.
 
 ## 2026-12-18 to 2026-12-19
 
