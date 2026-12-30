@@ -1,7 +1,7 @@
 /**
  * Keyword search behind the terminal's `search` command. Kept free of browser
  * APIs so it runs unchanged in Node tests. The backend repo
- * (cloudflare-worker-assistant) keeps its own copy for retrieval; the two
+ * (document-qa-api) keeps its own copy for retrieval; the two
  * copies are maintained separately.
  *
  * This is plain weighted substring counting, not semantic search: fast,

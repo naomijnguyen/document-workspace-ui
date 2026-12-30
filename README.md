@@ -1,6 +1,6 @@
-# Bootwitch Interface
+# Document Workspace UI
 
-[![CI](https://github.com/naomijnguyen/bootwitch-interface/actions/workflows/ci.yml/badge.svg)](https://github.com/naomijnguyen/bootwitch-interface/actions/workflows/ci.yml)
+[![CI](https://github.com/naomijnguyen/document-workspace-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/naomijnguyen/document-workspace-ui/actions/workflows/ci.yml)
 
 A file explorer, a terminal-style command surface, and a Markdown reader in one workspace.
 
@@ -55,7 +55,7 @@ npm run build
 
 ## Backend
 
-This repo is the frontend. The backend lives in [Cloudflare Worker Assistant](https://github.com/naomijnguyen/cloudflare-worker-assistant): a Cloudflare Worker API with passphrase sessions, rate limits, keyword retrieval over the same sample documents, and optional model answers.
+This repo is the frontend. The backend lives in [Document Q&A API](https://github.com/naomijnguyen/document-qa-api): a Cloudflare Worker API with passphrase sessions, rate limits, keyword retrieval over the same sample documents, and optional model answers.
 
 The two are not wired together yet. This interface still runs entirely in the browser, and its terminal does not call the assistant API. Connecting them is the next stage; see [the progression plan](docs/PROGRESSION.md).
 

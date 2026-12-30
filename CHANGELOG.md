@@ -1,6 +1,6 @@
 # Changelog
 
-Notable changes to Bootwitch Interface are recorded here, newest first.
+Notable changes to Document Workspace UI (formerly Bootwitch Interface) are recorded here, newest first.
 
 ## Unreleased
 
