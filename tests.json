@@ -1,0 +1,18 @@
+{
+  "about": "Protects the document workspace: routing, search and what may be published.",
+  "suites": [
+    {
+      "name": "Workspace tests",
+      "checks": "Page addresses, document search and the public file boundary.",
+      "run": "npm test"
+    },
+    {
+      "name": "Type check",
+      "checks": "TypeScript finds no mismatched types.",
+      "run": "npx tsc --noEmit"
+    }
+  ],
+  "gaps": [
+    "The file tree, terminal and reader have no browser tests."
+  ]
+}
